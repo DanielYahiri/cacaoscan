@@ -48,3 +48,8 @@ Claude outputs/
 
 # Exception : statistiques des garde-fous de l application (≈ 14 Mo), nécessaires en ligne
 !app/assets/ood.npz
+
+# Fichiers temporaires Office
+~$*
+~WRL*.tmp
+*.tmp
